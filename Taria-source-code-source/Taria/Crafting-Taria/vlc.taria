@@ -1,0 +1,16 @@
+# Taria Code Source Manifest (vlc.taria)
+# Host at GitHub: Taria-source-code-source/Taria/Crafting-Taria/vlc.taria
+# SECURITY: HTTPS only. NEVER commit private SSH keys!
+
+package = vlc
+version = latest
+description = VLC Media Player — universal audio and video player
+aliases = vlc, في ال سي, media-player
+ssh_key = SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT
+download_type = release
+target_os = linux
+repo_url = https://github.com/videolan/vlc
+ssh_auth_key = ~/.ssh/id_ed25519.pub
+location = release
+asset_name = vlc-linux-x86_64.tar.xz
+sha256 =

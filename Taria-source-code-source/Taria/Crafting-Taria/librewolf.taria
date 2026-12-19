@@ -1,0 +1,16 @@
+# Taria Code Source Manifest (librewolf.taria)
+# Host at GitHub: Taria-source-code-source/Taria/Crafting-Taria/librewolf.taria
+# NOTE: NEVER commit private SSH keys!
+
+package = librewolf
+version = latest
+description = Privacy-focused fork of Firefox — default security browser for Ubira OS
+aliases = librewolf, ليبر وولف, ليبيور, browser-private
+ssh_key = SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT
+download_type = release
+target_os = linux
+repo_url = https://gitlab.com/librewolf-community/browser/bsys6
+ssh_auth_key = ~/.ssh/id_ed25519.pub
+location = release
+asset_name = librewolf-linux-x86_64.tar.gz
+sha256 =

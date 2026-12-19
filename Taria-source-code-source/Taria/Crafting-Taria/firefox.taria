@@ -1,0 +1,16 @@
+# Taria Code Source Manifest (firefox.taria)
+# Host at GitHub: Taria-source-code-source/Taria/Crafting-Taria/firefox.taria
+# NOTE: NEVER commit private SSH keys!
+
+package = firefox
+version = latest
+description = Mozilla Firefox open-source web browser for Ubira OS
+aliases = firefox, فايرفوكس, mozilla-firefox, browser
+ssh_key = SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT
+download_type = release
+target_os = linux
+repo_url = https://github.com/mozilla/gecko-dev
+ssh_auth_key = ~/.ssh/id_ed25519.pub
+location = release
+asset_name = firefox-linux-x86_64.tar.xz
+sha256 =

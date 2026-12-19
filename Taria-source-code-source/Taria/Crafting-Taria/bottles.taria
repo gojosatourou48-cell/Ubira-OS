@@ -1,0 +1,16 @@
+# Taria Code Source Manifest (bottles.taria)
+# Host at GitHub: Taria-source-code-source/Taria/Crafting-Taria/bottles.taria
+# SECURITY: HTTPS only. NEVER commit private SSH keys!
+
+package = bottles
+version = latest
+description = Easily manage Windows software and games using Wine prefixes
+aliases = bottles, bottle, بوتلز, بوتل
+ssh_key = SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT
+download_type = release
+target_os = linux
+repo_url = https://github.com/bottlesdevs/Bottles
+ssh_auth_key = ~/.ssh/id_ed25519.pub
+location = release
+asset_name = bottles-linux-x86_64.flatpak
+sha256 =

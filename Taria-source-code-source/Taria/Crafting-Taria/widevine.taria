@@ -1,0 +1,16 @@
+# Taria Code Source Manifest (widevine.taria)
+# Host at GitHub: Taria-source-code-source/Taria/Crafting-Taria/widevine.taria
+# SECURITY: HTTPS only. NEVER commit private SSH keys!
+
+package = widevine
+version = latest
+description = Widevine CDM DRM plugin for protected streaming playback in Firefox/LibreWolf
+aliases = widevine, وايدفاين, drm
+ssh_key = SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT
+download_type = release
+target_os = linux
+repo_url = https://github.com/nicowallis/widevine-installer
+ssh_auth_key = ~/.ssh/id_ed25519.pub
+location = release
+asset_name = widevine-cdm-linux-x86_64.zip
+sha256 =

@@ -1,0 +1,22 @@
+# Taria Code Source Manifest (taria-code-source.taria)
+# Host at GitHub: Taria-source-code-source/Taria/Crafting-Taria/taria-code-source.taria
+# NOTE: NEVER commit private SSH keys! Use public key fingerprints or local paths only.
+
+package = davinci
+version = 1.0.0
+description = DaVinci package entry example for Taria custom source
+aliases = davinci, ديفينشي
+# 1. SSH Key reference (public key fingerprint)
+ssh_key = SHA256:REPLACE_WITH_YOUR_PUBLIC_KEY_FINGERPRINT
+# 2. Download type: release | git-ssh | git-https | archive
+download_type = release
+# 3. Target OS: linux | ubuntu | fedora | arch | macos | windows | any
+target_os = linux
+# 4. Repository URL to download from
+repo_url = https://github.com/YOUR_USER/Taria-source-code-source
+# 5. Secondary SSH auth key path (public reference)
+ssh_auth_key = ~/.ssh/id_ed25519.pub
+# 6. Where the package lives: release (recommended) | files
+location = release
+asset_name = davinci-linux.tar.gz
+sha256 =
