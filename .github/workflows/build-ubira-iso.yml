@@ -10,6 +10,8 @@ jobs:
   build-iso:
     runs-on: ubuntu-24.04
     timeout-minutes: 60
+    env:
+      GIT_DEFAULT_HASH: sha256
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -23,4 +25,3 @@ jobs:
           name: ubira-os-gnome-amd64-iso
           path: ubira-os-gnome-amd64.iso
           retention-days: 14
-        
