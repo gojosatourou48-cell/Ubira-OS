@@ -1,0 +1,26 @@
+name: Build Ubira OS GNOME ISO
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-iso:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build real Ubira OS GNOME Live ISO
+        run: sudo bash build-ubira-gnome.sh
+
+      - name: Upload Ubira OS GNOME ISO artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ubira-os-gnome-amd64-iso
+          path: ubira-os-gnome-amd64.iso
+          retention-days: 14
+        
